@@ -1,0 +1,43 @@
+# Python Virtual Environments
+venv/
+.venv/
+ENV/
+env/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Testing & Cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Operating System & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Embedding Cache
+.cache/
+
+# Temporary server logs and diagnostic output
+_server_*.log
+_server_err.log
+_server_out.log
+_test_output.txt
+
+# Temporary diagnostic script
+_diag_genai.py

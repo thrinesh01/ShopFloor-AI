@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopFloor AI Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="header-content">
+        <div class="status-indicator" title="Connected to Knowledge Base"></div>
+        <div>
+          <h1>ShopFloor AI Assistant</h1>
+          <p class="subtitle">Ground-truth Q&A for Maintenance Manuals, SOPs & Safety Procedures</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Chat Window -->
+    <main class="chat-container">
+      <div id="chat-messages" class="chat-messages">
+        <!-- Initial Welcome Message -->
+        <div class="message assistant-message">
+          <div class="message-content">
+            <p><strong>Hello! I am your ShopFloor Assistant.</strong></p>
+            <p>I can help answer questions regarding machine maintenance, quality inspection SOPs, and plant safety procedures directly from your verified PDF documents.</p>
+            <p class="note">If an answer cannot be found in the documentation, I will clearly state that rather than guessing.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Input Area -->
+      <form id="chat-form" class="chat-input-form">
+        <input
+          type="text"
+          id="question-input"
+          placeholder="Ask a question about maintenance, SOPs, or safety procedures..."
+          autocomplete="off"
+          required
+        />
+        <button type="submit" id="send-btn">
+          <span>Ask</span>
+        </button>
+      </form>
+    </main>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <small>ShopFloor AI Assistant &bull; Technical Assignment</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
