@@ -4,7 +4,7 @@
  * and rendering of answers with source document citations.
  */
 
-const API_BASE_URL = "http://localhost:8000";
+const API_BASE_URL = "";
 
 const chatMessages = document.getElementById("chat-messages");
 const chatForm = document.getElementById("chat-form");
